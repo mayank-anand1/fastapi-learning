@@ -1,1 +1,0 @@
-print("Hello starting my FastAPI journey")
